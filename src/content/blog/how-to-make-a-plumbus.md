@@ -5,7 +5,7 @@ pubDate: 'Jun 18 2024'
 heroImage: '/blog-placeholder-4.jpg'
 ---
 
-Ever wondered how they make Plumbuses? Today, we'll take you through the intricate manufacturing process of everyone's favorite household device. Please note that this is for educational purposes only – Plumbus manufacturing should only be attempted by certified professionals.
+HOLA.
 
 ## The Manufacturing Process
 
